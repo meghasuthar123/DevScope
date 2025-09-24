@@ -1,0 +1,14 @@
+{
+  "void org.example.Test.testFunction()": {
+    "executionCount": 68,
+    "executionTime": 4059000
+  },
+  "void org.example.Main.main(String[])": {
+    "executionCount": 34,
+    "executionTime": 71927300
+  },
+  "void org.example.Test.testThrows()": {
+    "executionCount": 68,
+    "executionTime": 761600
+  }
+}
